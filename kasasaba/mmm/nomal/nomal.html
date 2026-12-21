@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AmongUs 通常MOD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=M+PLUS+Rounded+1c:wght@500;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="nomal.css">
+  <script src="../meinn/meinn.js" defer></script>
+  <script src="role-accordion.js" defer></script>
+  <script src="../role-search.js?v=2" defer></script>
+</head>
+
+<body data-rain-assets="nomalpng">
+  <div class="rain" aria-hidden="true"></div>
+  <nav class="site-navigation" aria-label="ページメニュー">
+    <a class="brand-link" href="../meinn/meinn.html" aria-label="メインページへ">
+      <img class="site-icon" src="nomalpng/kasaqikonn.png" alt="">
+      <span>傘鯖</span>
+    </a>
+    <div class="header-social" aria-label="SNS">
+      <a href="https://discord.com/users/723520650756751450" target="_blank" rel="noopener noreferrer">
+        <img class="social-icon discord-icon" src="nomalpng/discord.webp" alt=""><span class="social-label">Discord</span>
+      </a>
+      <a href="https://x.com/amekasafr?s=11&amp;t=8Lrmal-DZrz3H1zplYZprA" target="_blank" rel="noopener noreferrer">
+        <img class="social-icon" src="nomalpng/X.avif" alt=""><span class="social-label">X</span>
+      </a>
+    </div>
+  </nav>
+  <nav class="page-links" aria-label="ページ切り替え">
+    <a class="active" href="nomal.html" aria-current="page">通常</a>
+    <a href="../yaminabe/yaminabe.html">闇鍋</a>
+  </nav>
+  <header>
+    <h1>AmongUs 通常MOD</h1>
+    <p class="mahjong-catch">役職・能力・設定一覧</p>
+    <div class="role-search" role="search">
+      <label for="role-search-input">役職・説明・設定を検索</label>
+      <input id="role-search-input" type="search" placeholder="役職名や能力を入力" autocomplete="off">
+      <button class="role-search-clear" type="button" hidden>クリア</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>役一覧</h2>
+      <ul class="mahjong-features">
+        <li>マッドメイト</li>
+          <p>クルーだがインポスターの味方をする。<br>インポスターと互いに視認できない。<br>ベントが使え、タスクはない。</p>
+          <p>ベントを使える：オン<br>属性を付与する：オフ</p>
+        <li>マッドスニッチ</li>
+          <p>クルーだがインポスターの味方をする。<br>インポスターと互いに視認できないが、規定タスクを完了するとマッドスニッチからインポスターを視認できる。</p>
+          <p>ベントを使える：オン<br>インポスターからも視認できる：オン<br>　↳インポスターが視認できるようになるタスク数：1個<br>効果を発動するタスク数：0個<br>タスクを上書きする：オン<br>　↳通常：0個<br>　↳ロング：0個<br>　↳ショート：1個<br>属性を付与する：オフ</p>
+        <li>シェリフ</li>
+          <p>インポスター陣営マッドメイト、ニュートラル、ラバーズをキルすることができる。<br>クルーメイトをキルすると自殺する。<br>設定回数までキルできる。<br>タスクはない。</p>
+          <p>キルクール：25秒<br>キルディスタンス：ショート<br>誤爆時ターゲットも死ぬ：オフ<br>キル可能回数：1回<br>全員生存時にキルできる：オン<br>マッドメイトをキルできる：オン<br>ニュートラルをキルできる：全てオン<br>ラバーズをキルできる：オン</p>
+        <li>メイヤー</li>
+          <p>会議の票を設定数持ち、まとめて1人またはスキップに入れることができる。</p>
+          <p>追加投票の個数：1個<br>覚醒を有効にする：オフ<br>ポータブルボタンを持っている：オフ</p>
+        <li>パン屋</li>
+          <p>生存していると、会議開始時にパン屋生存コメントがチャット欄に表示される。</p>
+          <p>設定なし</p>
+        <li>ベイト</li>
+          <p>キルされた時に、自分をキルした人に強制的にセルフレポートさせることができる。</p>
+          <p>通信妨害中でも能力が発揮される：オフ<br>通報までの遅延：0.5秒<br>ランダムでの追加遅延：0.5秒<br>一定タスク完了まで自覚できない：オフ</p>
+        <li>ジャッカル</li>
+          <p>すべてのプレイヤーを殺すことができる。<br>インポスターが残っておらず、生き残っているジャッカルカウントも人数がクルーと同じかそれ以上で勝利する。</p>
+          <p>キルクール：35秒<br>ベントを使える：オン<br>サボタージュを使用できる：オフ<br>インポスター視界：オン<br>サイドキックを作成できる：オフ<br>属性を付与する：オフ</p>
+
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
